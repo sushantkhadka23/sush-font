@@ -1,0 +1,16 @@
+name: Release
+on:
+  push:
+    tags: ["v*"]
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - run: test -f fonts/ttf/Sush-Regular.ttf
+      - run: zip -r "Sush-$GITHUB_REF_NAME.zip" fonts OFL.txt README.md
+      - run: gh release create "$GITHUB_REF_NAME" "Sush-$GITHUB_REF_NAME.zip" --generate-notes
+        env:
+          GH_TOKEN: ${{ github.token }}
