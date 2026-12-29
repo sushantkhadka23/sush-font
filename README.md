@@ -1,4 +1,9 @@
 # Sush
-A handwritten font, free for anyone to use.
-Status: work in progress.
-License: SIL Open Font License 1.1 (see OFL.txt)
+
+I've been told my handwriting is bad, so I thought, why not turn it into a font?
+
+A handwritten font, free for anyone to use. But why would you?
+
+**Status:** Work in progress.
+
+**License:** SIL Open Font License 1.1 (see OFL.txt).
