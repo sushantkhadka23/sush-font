@@ -1,1 +1,7 @@
 private/
+
+# macOS
+.DS_Store
+
+# Private files
+private/
